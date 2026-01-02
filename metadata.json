@@ -1,0 +1,7 @@
+{
+  "name": "Smart Bookstore Analytics",
+  "description": "A comprehensive financial and operational management system for dual-location bookstores, featuring automated P&L analysis, inventory forecasting, and Gemini-powered business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
